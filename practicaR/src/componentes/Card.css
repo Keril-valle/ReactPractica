@@ -1,0 +1,31 @@
+/* Estilos para el componente `Card`.
+    - `.contenedor-padre`: centra la carta en su contenedor padre.
+    - `.contenedor`: apariencia de la carta: borde, padding y layout.
+    - `.titulo` y `.parrafo`: estilos tipográficos internos.
+*/
+
+.contenedor{
+    border: 2px solid purple;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 10px;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
+}
+.contenedor-padre{
+    display: flex;
+    justify-content: center;
+}
+
+.titulo{
+    font-size: 24px;
+    font-weight: bold;
+    color: violet;
+}
+.parrafo{
+    font-size: 16px;
+    color: blueviolet;
+}
